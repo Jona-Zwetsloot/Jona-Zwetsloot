@@ -4,12 +4,11 @@ I make games, websites, apps, browser extensions.
 A lot of stuff.
 <br>
 
-For example, I created the browser extension [Somtoday Mod](https://github.com/Jona-Zwetsloot/Somtoday-Mod), which modifies the website of the Dutch school program Somtoday. It has around 65.000 weekly users right now. Pretty cool.
+For example, I created the browser extension [Somtoday Mod](https://github.com/Jona-Zwetsloot/Somtoday-Mod), which modifies the website of the Dutch school program Somtoday. It has around 80.000 weekly users right now. Pretty cool.
 <br>
 
-Other things I am working on:
-- Making my selfmade [social media network](https://chat.jonazwetsloot.nl) interoperable with ActivityPub and connected to the Fediverse (PHP, JS) 🌍
-- Improving the Somtoday Mod browser extension and the Somtoday Mod Android app (JS, Kotlin) 🆕
-- A [wplace-like game](https://place.jonazwetsloot.nl) which also allows you to explore different planets and the moon! (PHP, JS) 🌙🪐
-- A Javascript platformer game library (JS) 🎮
-- And some more stuff, currently Advent of Code! 🎅🎄
+I'm working on tons of things, some on Github, some not (yet). If you read this list, it'll probably be outdated (I really have too many sideprojects)
+- Making an ActivityPub integration for my selfmade [social media network](https://chat.jonazwetsloot.nl) (mostly PHP). I'm also considering making it Matrix-compatible if possible, but yeah first I have to get ActivityPub working properly.
+- Creating a procedurally generated game about evil dandelions (C#, Unity). The procedural part works already! I don't know if I'm going to release it, but it's a fun project
+- I've made a [wplace-like game](https://place.jonazwetsloot.nl) which also allows you to explore different planets and the moon! (again with PHP backend)
+- And as always, a lot of other things
